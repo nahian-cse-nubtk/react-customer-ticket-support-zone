@@ -1,0 +1,110 @@
+[
+  {
+    "id": "#1001",
+    "title": "Login issue",
+    "description": "Customer is unable to log into the portal with valid credentials.",
+    "customer": "Alice Johnson",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-01"
+  },
+  {
+    "id": "#1002",
+    "title": "Payment failure",
+    "description": "Transaction failed while processing payment with credit card.",
+    "customer": "Robert Smith",
+    "priority": "Low",
+    "status": "In Progress",
+    "createdAt": "2025-09-02"
+  },
+  {
+    "id": "#1003",
+    "title": "Account locked",
+    "description": "Customer’s account was locked after multiple failed login attempts.",
+    "customer": "Sophia Williams",
+    "priority": "Medium",
+    "status": "In Progress",
+    "createdAt": "2025-09-03"
+  },
+  {
+    "id": "#1004",
+    "title": "Bug in mobile app",
+    "description": "App crashes when navigating to the settings page on Android devices.",
+    "customer": "James Miller",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-04"
+  },
+  {
+    "id": "#1005",
+    "title": "Slow website loading",
+    "description": "Customer reports that the website takes too long to load on desktop.",
+    "customer": "Emma Davis",
+    "priority": "Low",
+    "status": "In Progress",
+    "createdAt": "2025-09-05"
+  },
+  {
+    "id": "#1006",
+    "title": "Refund request",
+    "description": "Customer has requested a refund for the order placed last week.",
+    "customer": "Michael Brown",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-06"
+  },
+  {
+    "id": "#1007",
+    "title": "Feature request",
+    "description": "Customer suggests adding dark mode support in the dashboard.",
+    "customer": "Olivia Garcia",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-09-07"
+  },
+  {
+    "id": "#1008",
+    "title": "Email not received",
+    "description": "Verification email not received after account registration.",
+    "customer": "William Martinez",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-08"
+  },
+  {
+    "id": "#1009",
+    "title": "Password reset issue",
+    "description": "Customer unable to reset password using the forgot password option.",
+    "customer": "Isabella Thomas",
+    "priority": "Medium",
+    "status": "In Progress",
+    "createdAt": "2025-09-09"
+  },
+  {
+    "id": "#1010",
+    "title": "Subscription cancellation",
+    "description": "Customer wants to cancel subscription before next billing cycle.",
+    "customer": "Ethan Wilson",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-09-10"
+  },
+  {
+    "id": "#1011",
+    "title": "Chat support delay",
+    "description": "Customer reports long waiting times when contacting live chat support.",
+    "customer": "Mia Clark",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-11"
+  },
+  {
+    "id": "#1012",
+    "title": "Order not delivered",
+    "description": "Customer claims that their package has not been delivered even after 7 days.",
+    "customer": "Daniel Lee",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-12"
+  }
+]
